@@ -1,6 +1,7 @@
 # yesyfhhf
 
 Hobbyist Native Cross-Platform Desktop Developer
+![HeliosDesktop icon](/images/pfp.png){: width="300" }
 
 ## About
 Hello fellas! I am yesyfhhf and I am a hobbyist native cross-platform desktop developer who mainly specializes in Java using the Swing GUI framework & Python with the QtWidgets framework, I also do some C++ and C#. I believe that anyone can learn to code if they try hard enough, except for myself when I tried to learn web development for this website and I decided to just use Markdown for it.
