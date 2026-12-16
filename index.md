@@ -14,7 +14,7 @@ An all-in-one desktop program built with Java using the Swing Framework and Mave
 - System information
 - Python automation
 
-![HeliosDesktop icon](/images/heliospic.png){: width="300" }
+![HeliosDesktop icon](/images/heliospic.png){: width="500" }
 
 ### HeliosProj
 Lightweight, single file code editor written in Python using the QtWidgets GUI Framework **UNRELEASED**
