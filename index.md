@@ -15,4 +15,4 @@ An all-in-one desktop program built with Java Swing and Maven.
 - Python automation
 
 ## Contact
-[github.com/yesyfhhf](https://github.com/yesyfhhf)
+publiclemondev@gmail.com
