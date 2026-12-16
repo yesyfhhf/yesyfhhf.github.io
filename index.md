@@ -8,6 +8,7 @@ Write a few sentences about yourself here.
 ## Projects
 ### [HeliosDesktop](https://github.com/yesyfhhf/HeliosDesktop)
 An all-in-one desktop program built with Java Swing and Maven.
+![HeliosDesktop Logo](/helios_icon.png)
 
 - Dashboard with clock and calendar
 - To-do list that saves between sessions
