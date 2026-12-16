@@ -26,4 +26,5 @@ Lightweight, single file code editor written in Python using the QtWidgets GUI F
 
 ## Contact
 publiclemondev@gmail.com
+
 [Github](https://github.com/yesyfhhf)
