@@ -14,7 +14,7 @@ An all-in-one desktop program built with Java Swing and Maven.
 - System information and resource monitor
 - Python automation
 
-![HeliosDesktop icon](/images/heliospic.png){: width="300" }
+![HeliosDesktop icon](/images/heliospic.png){: width="200" }
 
 ## Contact
 publiclemondev@gmail.com
