@@ -13,6 +13,7 @@ An all-in-one desktop program built with Java Swing and Maven.
 - To-do list that saves between sessions
 - System information and resource monitor
 - Python automation
+
 ![HeliosDesktop icon](/helios_icon.png){: width="300" }
 
 ## Contact
